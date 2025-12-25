@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Seven Segment</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#pengertian">Pengertian</a></li>
+        <li><a href="#anoda">Common Anoda</a></li>
+        <li><a href="#katoda">Common Katoda</a></li>
+        <li><a href="#video">Video</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <h1 id="home">Seven Segment Common Anoda dan Katoda</h1>
+
+      <div class="box" id="pengertian">
+        <h2>Pengertian Seven Segment</h2>
+        <p>
+          Seven Segment Display adalah sebuah komponen tampilan pada sistem
+          elektronika digital yang berfungsi untuk menampilkan angka, simbol
+          numerik, dan dalam kondisi tertentu beberapa huruf. Komponen ini
+          banyak digunakan pada berbagai perangkat elektronik karena bentuk
+          tampilannya sederhana, jelas, dan mudah dibaca oleh manusia. Seven
+          segment bekerja dengan memanfaatkan prinsip kerja Light Emitting Diode
+          (LED), di mana setiap segmen akan memancarkan cahaya ketika dialiri
+          arus listrik.
+        </p>
+
+        <p>
+          Disebut seven segment karena komponen ini terdiri dari tujuh segmen
+          utama yang disusun menyerupai pola angka digital. Ketujuh segmen
+          tersebut diberi label a, b, c, d, e, f, dan g, serta biasanya
+          dilengkapi dengan satu segmen tambahan berupa titik desimal (decimal
+          point). Setiap segmen dapat dikendalikan secara terpisah untuk menyala
+          atau mati sesuai kebutuhan.
+        </p>
+
+        <p>
+          Seven segment display termasuk dalam kategori perangkat keluaran
+          (output device) pada sistem digital. Komponen ini berfungsi sebagai
+          media visual yang menerjemahkan sinyal listrik dari rangkaian logika
+          digital, seperti counter, IC decoder, atau mikrokontroler, menjadi
+          informasi angka yang dapat dipahami oleh pengguna. Oleh karena itu,
+          seven segment display banyak digunakan pada alat ukur digital, jam
+          digital, kalkulator, penghitung otomatis, dan berbagai sistem
+          monitoring lainnya.
+        </p>
+      </div>
+
+      <div class="box">
+        <h2>Cara Kerja Seven Segment Display</h2>
+        <p>
+          Seven segment display bekerja berdasarkan prinsip dioda LED (Light
+          Emitting Diode). Setiap segmen pada seven segment merupakan sebuah LED
+          yang akan menyala apabila dialiri arus listrik dengan arah yang benar,
+          yaitu dari anoda ke katoda. Ketika arus listrik mengalir melalui LED,
+          terjadi proses konversi energi listrik menjadi energi cahaya, sehingga
+          segmen tersebut terlihat menyala dan dapat diamati secara visual.
+          Setiap segmen pada seven segment dapat dikendalikan secara terpisah
+          oleh rangkaian elektronik atau sistem digital. Artinya, setiap segmen
+          bisa diatur untuk menyala atau mati sesuai dengan sinyal logika yang
+          diberikan. Dengan mengaktifkan kombinasi segmen-segmen tertentu, seven
+          segment display mampu membentuk tampilan angka yang berbeda. Sebagai
+          contoh, untuk menampilkan angka 1, hanya segmen b dan c yang
+          diaktifkan, sedangkan segmen lainnya dimatikan. Untuk menampilkan
+          angka 8, seluruh segmen diaktifkan sehingga menghasilkan tampilan
+          angka yang lengkap.
+        </p>
+
+        <ul>
+          <li>Angka 0 → segmen a, b, c, d, e, f menyala</li>
+          <li>Angka 1 → segmen b dan c menyala</li>
+          <li>Angka 8 → semua segmen menyala</li>
+        </ul>
+
+        <img
+          src="https://softwareparticles.com/wp-content/uploads/2023/04/7seg-led-display-pintout-1.jpg"
+        />
+      </div>
+
+      <div class="box" id="anoda">
+        <h2>Seven Segment Common Anoda</h2>
+        <p>
+          Seven segment common anoda adalah salah satu jenis konfigurasi seven
+          segment display di mana semua kaki anoda dari LED pada setiap segmen
+          disatukan dan dihubungkan ke sumber tegangan positif (VCC). Pada
+          konfigurasi ini, setiap segmen akan menyala apabila pin segmen
+          tersebut diberi logika LOW (0 atau GND). Hal ini terjadi karena arus
+          listrik mengalir dari VCC melalui anoda bersama, kemudian melewati LED
+          pada segmen yang dipilih, dan selanjutnya mengalir ke ground melalui
+          pin segmen yang diberi logika LOW. Dengan kata lain, segmen aktif
+          ketika jalur keluaran berfungsi sebagai penyerap arus (current
+          sinking).
+        </p>
+        <img
+          src="https://www.engineersgarage.com/wp-content/uploads/2/2/1/5/22159166/common-anode-vs-common-cathode-equivalent-circuit_orig.png"
+        />
+      </div>
+
+      <div class="box" id="katoda">
+        <h2>Seven Segment Common Katoda</h2>
+        <p>
+          Seven segment common katoda adalah jenis konfigurasi seven segment
+          display di mana semua kaki katoda dari LED pada setiap segmen
+          disatukan dan dihubungkan langsung ke ground (GND). Pada konfigurasi
+          ini, setiap segmen akan menyala apabila pin segmen tersebut diberi
+          logika HIGH (1 atau VCC). Ketika sebuah pin segmen diberi logika HIGH,
+          arus listrik akan mengalir dari pin output menuju LED pada segmen
+          tersebut, kemudian mengalir ke ground melalui katoda bersama. Aliran
+          arus inilah yang menyebabkan LED menyala dan menghasilkan cahaya pada
+          segmen yang aktif. Sebaliknya, jika pin segmen diberi logika LOW, maka
+          tidak terjadi aliran arus sehingga segmen akan mati.
+        </p>
+        <img
+          src="https://betlux.com/product/seven-segment-led-displays-common-anode-common-cathode-circuit.jpg"
+        />
+      </div>
+
+      <div class="box">
+        <h2>Tabel Referensi</h2>
+        <table>
+          <tr>
+            <th>No</th>
+            <th>Judul Referensi</th>
+            <th>Sumber</th>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>Seven Segment Display Basics</td>
+            <td>electronics-tutorials.ws</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Common Anode vs Common Cathode</td>
+            <td>engineersgarage.com</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Seven Segment Display</td>
+            <td>wikipedia.org</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Seven Segment Display Pin Configuration</td>
+            <td>components101.com</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>How Seven Segment Displays Work</td>
+            <td>allaboutcircuits.com</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="box" id="video">
+        <h2>Video Penjelasan</h2>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/527ZGA5kIpg"
+          title="Video Penjelasan Seven Segment"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        >
+        </iframe>
+      </div>
+
+      <div class="box">
+        <h2>Anggota Kelompok</h2>
+        <ul>
+          <li>Panji Malik - 202431202</li>
+          <li>Nafis Dhiyaulhaq - 202431161</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Blog Seven Segment | Tugas Kelompok</p>
+    </footer>
+  </body>
+</html>
